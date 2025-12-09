@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            purpleDark: "#0f0720",
+            purpleDeep: "#180a2a",
+            glow: "#723cff",
+          },
+          boxShadow: {
+            glow: "0 0 40px rgba(114,60,255,0.6)",
+            card: "0 20px 50px rgba(0,0,0,0.45)",
+          },
+          animation: {
+            float: "float 6s ease-in-out infinite",
+            fade: "fadeIn 1.4s ease-out forwards",
+          },
+          keyframes: {
+            float: {
+              "0%, 100%": { transform: "translateY(0)" },
+              "50%": { transform: "translateY(-10px)" }
+            },
+            fadeIn: {
+              "0%": { opacity: 0, transform: "translateY(20px)" },
+              "100%": { opacity: 1, transform: "translateY(0)" }
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background: linear-gradient(180deg, #10061a, #0a0410);
+    }
+    .neon-text {
+      text-shadow: 0 0 15px rgba(114, 60, 255, 0.7);
+    }
+  </style>
+</head>
+
+<body class="text-white antialiased">
+
+<!-- Container -->
+<div class="max-w-6xl mx-auto px-6 md:px-8 lg:px-10">
+
+  <!-- NAV -->
+  <header class="py-7 flex items-center justify-between animate-fade">
+    <div class="flex items-center gap-3">
+      <div class="w-12 h-12 rounded-xl bg-gradient-to-br
+          flex items-center justify-center shadow-glow">
+        <img src="Logo.png" class="w-8" />
+      </div>
+    </div>
+
+    <nav class="hidden md:flex gap-10 text-sm opacity-90">
+      <a href="#" class="hover:text-purple-300 transition">Home</a>
+      <a href="#" class="hover:text-purple-300 transition">About</a>
+      <a href="#" class="hover:text-purple-300 transition">Lab</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="mt-20 grid grid-cols-1 md:grid-cols-3 gap-10 relative">
+
+  <!-- IMAGE + ARROW -->
+  <div class="relative flex justify-center md:justify-start">
+
+    <!-- Profile Image -->
+    <img src="image 1.png"
+         class="w-56 rounded-full shadow-[0_0_40px_rgba(124,58,237,0.6)]" />
+
+    <!-- Arrow pointing to TOP of the image -->
+    
+  </div>
+
+
+  <!-- TEXT AREA -->
+  <div class="md:col-span-2">
+
+    <!-- Move this text RIGHT -->
+    <p class="text-lg mb-3 ml-2 md:ml-0">
+      Hello! I Am
+      <span class="text-purple-400 font-semibold">Md Enzamul Haque Shihab</span>
+    </p>
+
+    <!-- Main Heading -->
+    <h1 class="text-5xl font-extrabold neon-text leading-tight">
+      I'm a <span id="typewriter" class="text-purple-400"></span>
+    </h1>
+
+    <p class="mt-4 text-sm opacity-80 max-w-xl leading-relaxed">
+      Currently, I'm a student at <span class="text-purple-300 underline">BUBT</span>.
+      Frontend Developer skilled in HTML, CSS, Tailwind, JavaScript — passionate
+      about creating smooth, modern UI.
+    </p>
+
+    <div class="mt-6 flex items-center gap-5">
+      <a href="#"
+         class="bg-gradient-to-r from-purple-600 to-purple-700 px-5 py-2.5 rounded-full shadow-lg flex items-center gap-2 hover:scale-105 transition">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" stroke="currentColor">
+          <path stroke-linecap="round" stroke-width="2" d="M12 4v16m8-8H4" />
+        </svg>
+        Download CV
+      </a>
+
+      <a href="#" class="opacity-80 hover:text-purple-300 transition">Contact</a>
+    </div>
+
+  </div>
+</section>
+
+
+
+  <!-- WORK EXPERIENCE -->
+  <section class="my-20">
+    <h3 class="text-3xl font-semibold mb-10 animate-fade">Work Experience</h3>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-7">
+      
+      <!-- CARD TEMPLATE -->
+      <div class="rounded-2xl p-6 bg-gradient-to-b from-purpleDeep to-purpleDark 
+          border border-white/10 shadow-card backdrop-blur-xl hover:scale-[1.02] transition-all">
+        <div class="flex gap-5">
+          <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-purple-700 to-purple-500 
+              flex items-center justify-center shadow-glow">
+            <svg class="w-7 h-7" fill="white"><path d="M12 2L2 7l10 5 10-5z"/></svg>
+          </div>
+
+          <div>
+            <h4 class="font-semibold text-lg">CIB on the Mobile</h4>
+            <p class="text-xs opacity-70 mt-1">Mobile banking redesign & new feature development.</p>
+            <a href="#" class="text-xs mt-3 inline-block px-3 py-1 rounded-full border border-white/10 hover:bg-purple-500/10 transition">
+              Learn more
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Duplicate this card for others (unchanged text) -->
+      <div class="rounded-2xl p-6 bg-gradient-to-b from-purpleDeep to-purpleDark 
+          border border-white/10 shadow-card backdrop-blur-xl hover:scale-[1.02] transition-all">
+        <div class="flex gap-5">
+          <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-purple-700 to-purple-500 flex items-center justify-center">
+            <svg class="w-7 h-7" fill="white"><path d="M3 7l9 5 9-5z"/></svg>
+          </div>
+          <div>
+            <h4 class="font-semibold text-lg">CIB on the Mobile</h4>
+            <p class="text-xs opacity-70 mt-1">A/B testing & micro-interactions updates.</p>
+            <a href="#" class="text-xs mt-3 inline-block px-3 py-1 rounded-full border border-white/10 hover:bg-purple-500/10 transition">
+              Learn more
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="py-16 text-center">
+    <img src="Skills.png" class="w-full max-w-4xl mx-auto animate-float opacity-95" />
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="py-14">
+
+    <!-- Project 1 -->
+    <div class="flex flex-col lg:flex-row items-center gap-10">
+      <div class="max-w-md bg-purple-900/40 backdrop-blur-xl border border-white/10 rounded-2xl p-6 shadow-card">
+        <h5 class="text-purple-300 mb-2 text-sm">Featured Project</h5>
+        <h3 class="text-2xl font-semibold">Example Project</h3>
+        <p class="text-sm opacity-80 mt-3 leading-relaxed">
+          A Spotify data visualization web app with playlist generation & audio analysis UI.
+        </p>
+      </div>
+
+      <div class="lg:w-1/2">
+        <img src="Portfolio-2.png" 
+             class="w-full rounded-xl shadow-xl hover:scale-105 transition" />
+      </div>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="flex flex-col lg:flex-row-reverse items-center gap-10 mt-14">
+      <div class="max-w-md bg-purple-900/40 backdrop-blur-xl border border-white/10 rounded-2xl p-6 shadow-card">
+        <h5 class="text-purple-300 mb-2 text-sm">Featured Project</h5>
+        <h3 class="text-2xl font-semibold">Example Project</h3>
+        <p class="text-sm opacity-80 mt-3 leading-relaxed">
+          View your top artists, tracks, and detailed audio stats with an elegant dashboard.
+        </p>
+      </div>
+
+      <div class="lg:w-1/2">
+        <img src="Portfolio-2.png" 
+             class="w-full rounded-xl shadow-xl hover:scale-105 transition" />
+      </div>
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-16">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+
+      <div>
+        <h4 class="text-xl font-semibold mb-3">Contact</h4>
+        <p class="text-sm opacity-80 max-w-lg leading-relaxed">
+          I'm looking to join a creative team focusing on meaningful digital experiences.  
+          Let's connect if you have a project in mind.
+        </p>
+
+        <p class="mt-4 text-purple-300 text-sm">mdshihab8007@gmail.com</p>
+
+        <div class="flex gap-4 mt-5">
+          <a href="#" class="w-9 h-9 rounded-full bg-white/5 grid place-items-center hover:bg-purple-500/20 transition"><img src="facebook.png"/></a>
+          <a href="#" class="w-9 h-9 rounded-full bg-white/5 grid place-items-center hover:bg-purple-500/20 transition"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="w-9 h-9 rounded-full bg-white/5 grid place-items-center hover:bg-purple-500/20 transition">G</a>
+        </div>
+      </div>
+
+      <div class="flex items-end justify-start">
+        <p class="opacity-60 text-sm">© 2025 Md Enzamul Haque Shihab</p>
+      </div>
+
+    </div>
+  </footer>
+
+</div>
+<script>
+  const words = ["Frontend Developer", "Software Engineer", "Frontend Developer"];
+  let i = 0;
+  let j = 0;
+  let isDeleting = false;
+  const speed = 120;
+  const typewriter = document.getElementById("typewriter");
+
+  function typeEffect() {
+    let currentWord = words[i];
+
+    if (!isDeleting) {
+      typewriter.textContent = currentWord.slice(0, j++);
+      if (j > currentWord.length) {
+        isDeleting = true;
+        setTimeout(typeEffect, 1500);
+        return;
+      }
+    } else {
+      typewriter.textContent = currentWord.slice(0, j--);
+      if (j < 0) {
+        isDeleting = false;
+        i = (i + 1) % words.length;
+      }
+    }
+
+    setTimeout(typeEffect, isDeleting ? speed / 2 : speed);
+  }
+
+  typeEffect();
+</script>
+
+</body>
+</html>
